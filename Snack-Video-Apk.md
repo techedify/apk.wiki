@@ -2,6 +2,8 @@
 
 Making videos and sharing has never been so easy with [Snack Video Apk](https://www.techedify.info/snack-video-apk/), with a wide selection of mobile apps available to capture, edit and distribute your footage. some are squeezed down smartphone versions of powerful, storage consuming,desktop video editing softwares. Some has very user unfriendly interfaces you may struggle to work with. So here is some good news. All in one specialist video streaming software **SNACK VIDEO APK** !
 
+![Snack Video Apk](https://www.techedify.info/wp-content/uploads/2020/12/snack-video-apk.jpg)
+
 ## Here is the Specification of Snack Video Apk
 
 * Name:  Snack Video APK
